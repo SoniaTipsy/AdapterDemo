@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdapterDemo", "AdapterDemo\AdapterDemo.csproj", "{CA40C3F0-77B0-482B-9CCA-6AC5EB02B193}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Adapters", "Adapters", "{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}"
+	ProjectSection(SolutionItems) = preProject
+		AdapterDemo\DatabaseReader.cs = AdapterDemo\DatabaseReader.cs
+		AdapterDemo\SqlAdapter.cs = AdapterDemo\SqlAdapter.cs
+		AdapterDemo\XmlAdapter.cs = AdapterDemo\XmlAdapter.cs
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Databases", "Databases", "{5333E57D-0AAA-4395-A0CE-C0BA6543E37E}"
+	ProjectSection(SolutionItems) = preProject
+		AdapterDemo\JsonDatabase.cs = AdapterDemo\JsonDatabase.cs
+		AdapterDemo\SqlDatabase.cs = AdapterDemo\SqlDatabase.cs
+		AdapterDemo\XmlDatabase.cs = AdapterDemo\XmlDatabase.cs
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{6237C54C-4144-47DB-B753-529DEBFACA71}"
+	ProjectSection(SolutionItems) = preProject
+		AdapterDemo\DataService.cs = AdapterDemo\DataService.cs
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CA40C3F0-77B0-482B-9CCA-6AC5EB02B193}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA40C3F0-77B0-482B-9CCA-6AC5EB02B193}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA40C3F0-77B0-482B-9CCA-6AC5EB02B193}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA40C3F0-77B0-482B-9CCA-6AC5EB02B193}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8ECA948E-F2F5-4578-9BAE-CC8D425AE14C}
+	EndGlobalSection
+EndGlobal
